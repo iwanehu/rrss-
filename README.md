@@ -2,7 +2,13 @@
 
 ## Description
 
-[**Replace this with a concise and engaging description of your project.** What problem does it solve? What are its key features? Who is it for?]
+rrss- is a Java-based application designed for managing employee records. It provides a straightforward solution for storing, retrieving, and updating employee information. Key features include:
+
+*   Storing employee data such as ID, name, and salary.
+*   Reading employee data from a persistent data file (`empleados.dat`).
+*   Basic data management operations.
+
+Built with a focus on simplicity and data persistence, rrss- aims to provide a foundational system for managing employee data in small to medium-sized organizations.
 
 ## Table of Contents
 
